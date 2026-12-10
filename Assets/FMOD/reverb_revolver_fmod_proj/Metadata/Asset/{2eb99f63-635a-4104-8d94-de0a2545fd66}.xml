@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodableAsset" id="{2eb99f63-635a-4104-8d94-de0a2545fd66}">
+		<property name="assetPath">
+			<value>guns/</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{0a46cf57-6656-40d9-8983-0ca4a5cac7f3}</destination>
+		</relationship>
+	</object>
+</objects>

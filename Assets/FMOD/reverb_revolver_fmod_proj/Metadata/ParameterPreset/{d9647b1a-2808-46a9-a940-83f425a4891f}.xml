@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{d9647b1a-2808-46a9-a940-83f425a4891f}">
+		<property name="name">
+			<value>EnemyCloseness</value>
+		</property>
+		<relationship name="folder">
+			<destination>{b7953d69-c942-47d5-9a33-e07447325ddb}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{9cf3d2a5-a976-4449-8cb6-4ff8bdcefa5b}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{9cf3d2a5-a976-4449-8cb6-4ff8bdcefa5b}">
+		<property name="maximum">
+			<value>10</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

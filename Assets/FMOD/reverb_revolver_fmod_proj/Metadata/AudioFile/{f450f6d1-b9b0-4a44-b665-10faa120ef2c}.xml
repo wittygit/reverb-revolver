@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{f450f6d1-b9b0-4a44-b665-10faa120ef2c}">
+		<property name="assetPath">
+			<value>guns/gun_1_shot.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>2.665328798185941</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{0a46cf57-6656-40d9-8983-0ca4a5cac7f3}</destination>
+		</relationship>
+	</object>
+</objects>
