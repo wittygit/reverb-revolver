@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EventFolder" id="{16ef06ce-8bec-4e0d-9416-df650bea7876}">
+		<property name="name">
+			<value>Whir</value>
+		</property>
+		<relationship name="folder">
+			<destination>{ed3cbc72-4883-4a9d-b580-46b9214b780c}</destination>
+		</relationship>
+	</object>
+</objects>

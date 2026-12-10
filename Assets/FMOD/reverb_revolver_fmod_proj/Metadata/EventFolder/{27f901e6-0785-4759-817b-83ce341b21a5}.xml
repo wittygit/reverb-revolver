@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EventFolder" id="{27f901e6-0785-4759-817b-83ce341b21a5}">
+		<property name="name">
+			<value>warning VO</value>
+		</property>
+		<relationship name="folder">
+			<destination>{d73074a3-c609-43a5-819b-12ec3c282bb2}</destination>
+		</relationship>
+	</object>
+</objects>
