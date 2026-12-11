@@ -1,3 +1,4 @@
+using FMOD.Studio;
 using System;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -13,8 +14,7 @@ public class Enemy : MonoBehaviour
     {
         player = GameObject.FindGameObjectWithTag("Player");
         transform.position = SpawnPosition;
-        GameManager.Instance.SetFMODPosition(GameManager.Instance.zombieLoop, this.gameObject);
-        GameManager.Instance.StartSound(GameManager.Instance.zombieLoop, GameManager.Instance.zombieLoopEvent);
+        GameManager.Instance.StartSound(ref GameManager.Instance.zombieLoop, GameManager.Instance.zombieLoopEvent, this.gameObject);
     }
 
     void Update()
@@ -25,14 +25,14 @@ public class Enemy : MonoBehaviour
             transform.position = Vector3.MoveTowards(transform.position, playerPosition, GameManager.Instance.EnemySpeed * Time.deltaTime);
         }
 
-        GameManager.Instance.SetFMODPosition(GameManager.Instance.zombieLoop, this.gameObject);
+        GameManager.Instance.zombieLoop.set3DAttributes(FMODUnity.RuntimeUtils.To3DAttributes(gameObject));
     }
 
     public void Die()
     {
-        GameManager.Instance.StopSound(GameManager.Instance.zombieLoop);
-        GameManager.Instance.SetFMODPosition(GameManager.Instance.gunImpact, gameObject);
-        GameManager.Instance.PlayOneShot(GameManager.Instance.gunImpact, GameManager.Instance.gunImpactEvent);
+        GameManager.Instance.StopSound(ref GameManager.Instance.zombieLoop);
+        GameManager.Instance.gunImpact.set3DAttributes(FMODUnity.RuntimeUtils.To3DAttributes(gameObject));
+        GameManager.Instance.PlayOneShot(ref GameManager.Instance.gunImpact, GameManager.Instance.gunImpactEvent, this.gameObject);
         // play death sound
         GameManager.Instance.AddScore();
         Vector3 newSpawnPosition = possibleSpawnPositions[UnityEngine.Random.Range(0, possibleSpawnPositions.Length-1)];

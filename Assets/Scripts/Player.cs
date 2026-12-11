@@ -2,6 +2,8 @@ using NUnit.Framework;
 using UnityEngine;
 using System.Collections.Generic;
 using Unity.VisualScripting;
+using UnityEngine.SceneManagement;
+using UnityEditor.Rendering;
 
 public class Player : MonoBehaviour
 {
@@ -54,6 +56,7 @@ public class Player : MonoBehaviour
 
     void Shoot()
     {
+        GameManager.Instance.PlayOneShot(ref GameManager.Instance.gunShot, GameManager.Instance.gunShotEvent, this.gameObject);
         canShoot = false;
         GameObject bullet;
         bullet = Instantiate(bulletPrefab, transform.position, Quaternion.identity);
@@ -74,5 +77,21 @@ public class Player : MonoBehaviour
                 shootDelayCounter = 0f;
             }
         }
+    }
+
+    private void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.CompareTag("Enemy"))
+        {
+            PlayerDeath();
+        }
+    }
+
+    private void PlayerDeath()
+    {
+        GameManager.Instance.StopSound(ref GameManager.Instance.windLoop);
+        GameManager.Instance.PlayOneShot(ref GameManager.Instance.playerDeath, GameManager.Instance.playerDeathEvent, this.gameObject);
+        GameManager.Instance.StopSound(ref GameManager.Instance.zombieLoop);
+        SceneManager.LoadScene("Outro");
     }
 }

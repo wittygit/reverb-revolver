@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &174995916199794854
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6017645664263459457}
+  - component: {fileID: 2682867080618256332}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: GameManager
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6017645664263459457
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 174995916199794854}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1, z: 20}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2682867080618256332
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 174995916199794854}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 348b2f5f449599c40a269b41ea1c3b1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  Score: 0
+  EnemySpeed: 2
+  enemyPrefab: {fileID: 8011277916298671714, guid: bf44a49c606eb484dbed2acee00782af, type: 3}
+  speedIncrementRate: 0.25
+  gunShotEvent:
+    Guid:
+      Data1: 2045213456
+      Data2: 1247299447
+      Data3: -109034853
+      Data4: -847410487
+    Path: event:/Gun/Shots/gun 1 shot
+  gunImpactEvent:
+    Guid:
+      Data1: 1928309616
+      Data2: 1152049986
+      Data3: 1578650001
+      Data4: -474949670
+    Path: event:/Gun/Impacts/gun 1 impact
+  gunNearMissEvent:
+    Guid:
+      Data1: -131678478
+      Data2: 1240863254
+      Data3: -2002496068
+      Data4: -1926327802
+    Path: event:/Gun/Whir/near miss
+  playerBreathLoopEvent:
+    Guid:
+      Data1: -878067325
+      Data2: 1337837614
+      Data3: -1028963417
+      Data4: 941922510
+    Path: event:/Player/VO/grunts/breaths/player breath loop (vary intensity)
+  playerDeathEvent:
+    Guid:
+      Data1: -773378372
+      Data2: 1172869155
+      Data3: -308292449
+      Data4: -180470713
+    Path: event:/Player/VO/grunts/player death
+  zombieLoopEvent:
+    Guid:
+      Data1: 2104476571
+      Data2: 1169158077
+      Data3: -1306038123
+      Data4: 1370973196
+    Path: event:/Zombies/Loops/Zombie Noise Loop
+  windLoopEvent:
+    Guid:
+      Data1: -1818596227
+      Data2: 1122888976
+      Data3: -501579368
+      Data4: -1773290207
+    Path: event:/Ambience/wind loop
+  musicLoopEvent:
+    Guid:
+      Data1: -1551760283
+      Data2: 1136520042
+      Data3: 267928499
+      Data4: 1984723745
+    Path: event:/Music/game loop
+  dispatchIntroEvent:
+    Guid:
+      Data1: -173646359
+      Data2: 1257351146
+      Data3: 611240614
+      Data4: 344537197
+    Path: event:/Player/VO/story info VO/intro dialogue/intro dialogue
+  dispatchWarningEvent:
+    Guid:
+      Data1: -1531614345
+      Data2: 1236284059
+      Data3: 1957434008
+      Data4: 1481790465
+    Path: event:/Player/VO/warning VO/right next to me!
+  dispatchOutroEvent:
+    Guid:
+      Data1: 2110750220
+      Data2: 1253149889
+      Data3: 205714580
+      Data4: 825165519
+    Path: event:/Player/VO/story info VO/outro dialogue/outro

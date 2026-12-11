@@ -26,7 +26,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 0
+  Length: 1800
 --- !u!114 &-7785816621599105455
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42,10 +42,10 @@ MonoBehaviour:
   Path: Assets/FMOD/reverb_revolver_fmod_proj/Build/Desktop/VO.bank
   Name: VO
   StudioPath: bank:/VO
-  lastModified: 639325600316819724
+  lastModified: 639325685073898639
   FileSizes:
   - Name: Desktop
-    Value: 57216
+    Value: 800832
   Exists: 1
 --- !u!114 &-7397470394671514764
 MonoBehaviour:
@@ -89,10 +89,10 @@ MonoBehaviour:
   Path: Assets/FMOD/reverb_revolver_fmod_proj/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 639325600316101842
+  lastModified: 639325703666695659
   FileSizes:
   - Name: Desktop
-    Value: 66592
+    Value: 786304
   Exists: 1
 --- !u!114 &-6691014327142352467
 MonoBehaviour:
@@ -120,7 +120,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 0
+  Length: 43628
 --- !u!114 &-5542889010241586862
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -143,11 +143,11 @@ MonoBehaviour:
   - {fileID: -6827322323539905390}
   IsStream: 0
   Is3D: 0
-  IsOneShot: 1
+  IsOneShot: 0
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 0
+  Length: 59448
 --- !u!114 &-2704357971467710053
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -174,7 +174,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 3400
+  Length: 2600
 --- !u!114 &-2648695814211420808
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -217,10 +217,10 @@ MonoBehaviour:
   Path: Assets/FMOD/reverb_revolver_fmod_proj/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639325214331864598
+  lastModified: 639325676189476674
   FileSizes:
   - Name: Desktop
-    Value: 1806
+    Value: 1868
   Exists: 1
 --- !u!114 &-819802897658963361
 MonoBehaviour:
@@ -272,7 +272,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 0
+  Length: 890
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -307,13 +307,14 @@ MonoBehaviour:
   - {fileID: -567884978026838491}
   - {fileID: 3381624690740874524}
   - {fileID: -6691014327142352467}
+  - {fileID: 910688321665874917}
   EditorParameters: []
   MasterBanks:
   - {fileID: 3568320737981593776}
   StringsBanks:
   - {fileID: -2246397225315821016}
   cacheVersion: 131861
-  cacheTime: 639325600316819724
+  cacheTime: 639325703666695659
   SerializableEventsDict:
   - key: event:/Music/game loop
     index: 0
@@ -345,6 +346,8 @@ MonoBehaviour:
     index: 13
   - key: event:/Player/VO/story info VO/intro dialogue/intro dialogue
     index: 14
+  - key: event:/Player/VO/story info VO/outro dialogue/outro
+    index: 15
 --- !u!114 &289053703558888800
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -392,6 +395,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &910688321665874917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Player/VO/story info VO/outro dialogue/outro
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Player/VO/story info VO/outro dialogue/outro
+  Guid:
+    Data1: 2110750220
+    Data2: 1253149889
+    Data3: 205714580
+    Data4: 825165519
+  Banks:
+  - {fileID: -7785816621599105455}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 17456
 --- !u!114 &3381624690740874524
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -434,7 +464,7 @@ MonoBehaviour:
   Path: Assets/FMOD/reverb_revolver_fmod_proj/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639325214331859566
+  lastModified: 639325676189461639
   FileSizes:
   - Name: Desktop
     Value: 1074

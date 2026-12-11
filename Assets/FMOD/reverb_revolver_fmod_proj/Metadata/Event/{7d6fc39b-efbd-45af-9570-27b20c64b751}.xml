@@ -102,9 +102,8 @@
 	<object class="MixerBusPanner" id="{1b8b77d8-c914-4196-aabb-4004b8abe3dd}" />
 	<object class="MultiSound" id="{29419767-3139-4f2c-861d-4ba7d91413e3}">
 		<property name="length">
-			<value>3.4000000000000004</value>
+			<value>2.6000000000000001</value>
 		</property>
-		<property name="name" />
 		<relationship name="modulators">
 			<destination>{b6e1b254-2bc7-40ec-ab68-49fd0184c2ca}</destination>
 		</relationship>
@@ -133,7 +132,7 @@
 			<value>0</value>
 		</property>
 		<property name="length">
-			<value>3.4000000000000004</value>
+			<value>2.6000000000000001</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{23e47dbc-8699-43d2-aaeb-aa2ab147b914}</destination>

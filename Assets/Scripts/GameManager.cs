@@ -28,6 +28,10 @@ public class GameManager : MonoBehaviour
 
     public FMOD.Studio.EventInstance musicLoop;
 
+    public FMOD.Studio.EventInstance dispatchIntro;
+    public FMOD.Studio.EventInstance dispatchWarning;
+    public FMOD.Studio.EventInstance dispatchOutro;
+
 
     public FMODUnity.EventReference gunShotEvent;
     public FMODUnity.EventReference gunImpactEvent;
@@ -41,6 +45,11 @@ public class GameManager : MonoBehaviour
     public FMODUnity.EventReference windLoopEvent;
 
     public FMODUnity.EventReference musicLoopEvent;
+
+    public FMODUnity.EventReference dispatchIntroEvent;
+    public FMODUnity.EventReference dispatchWarningEvent;
+    public FMODUnity.EventReference dispatchOutroEvent;
+
 
 
     void Awake()
@@ -57,16 +66,6 @@ public class GameManager : MonoBehaviour
         DontDestroyOnLoad(this.gameObject);
     }
 
-    void Start()
-    {
-        StartCoroutine(SpawnEnemy(0f, new Vector3(0, 1, 20)));
-    }
-
-    void Update()
-    {
-        
-    }
-
     public IEnumerator SpawnEnemy(float duration, Vector3 pos)
     {
         yield return new WaitForSeconds(duration);
@@ -80,28 +79,30 @@ public class GameManager : MonoBehaviour
         EnemySpeed += speedIncrementRate;
     }
 
-    public void StartSound(FMOD.Studio.EventInstance eventInstance, FMODUnity.EventReference eventReference)
+    public void StartSound(ref FMOD.Studio.EventInstance eventInstance, FMODUnity.EventReference eventReference, GameObject obj)
     {
         eventInstance = FMODUnity.RuntimeManager.CreateInstance(eventReference);
+        eventInstance.set3DAttributes(FMODUnity.RuntimeUtils.To3DAttributes(obj));
         eventInstance.start();
     }
 
-    public void StopSound(FMOD.Studio.EventInstance eventInstance)
+    public void StopSound(ref FMOD.Studio.EventInstance eventInstance)
     {
         eventInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
         eventInstance.release();
     }
     
-    public void PlayOneShot(FMOD.Studio.EventInstance eventInstance, FMODUnity.EventReference eventReference)
+    public void PlayOneShot(ref FMOD.Studio.EventInstance eventInstance, FMODUnity.EventReference eventReference, GameObject obj)
     {
         eventInstance = FMODUnity.RuntimeManager.CreateInstance(eventReference);
+        eventInstance.set3DAttributes(FMODUnity.RuntimeUtils.To3DAttributes(obj));
         eventInstance.start();
         eventInstance.release();
     }
 
-    public void SetFMODPosition(FMOD.Studio.EventInstance eventInstance, GameObject gameObject)
+    public void StartNon3DSound(ref FMOD.Studio.EventInstance eventInstance, FMODUnity.EventReference eventReference)
     {
-        eventInstance.set3DAttributes(FMODUnity.RuntimeUtils.To3DAttributes(gameObject));
+        eventInstance = FMODUnity.RuntimeManager.CreateInstance(eventReference);
+        eventInstance.start();
     }
-
 }
