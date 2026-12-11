@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{19815f3a-c88d-46b0-913f-ff3f54101145}">
+		<property name="assetPath">
+			<value>zombies/zombie_grunt_02.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.79874999999999996</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{0a46cf57-6656-40d9-8983-0ca4a5cac7f3}</destination>
+		</relationship>
+	</object>
+</objects>

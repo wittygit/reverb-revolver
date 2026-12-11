@@ -8,7 +8,7 @@
 			<value>gun 1 impact</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{88631a93-ca40-44cb-a26f-2a246019d19e}</destination>
@@ -128,6 +128,7 @@
 	<object class="MixerBusEffectChain" id="{1dfb3597-03c2-44ce-8290-8a72453b5fa5}">
 		<relationship name="effects">
 			<destination>{6beba356-8b36-4840-ad92-4d17add82dd0}</destination>
+			<destination>{1e077956-d722-480e-957d-060858d6ab4c}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{be4ee9ad-c164-41eb-a025-ea0f094c553e}" />
@@ -147,5 +148,6 @@
 	</object>
 	<object class="MixerBusPanner" id="{133bbff5-91b6-4f8d-a955-6e90ee4367bc}" />
 	<object class="MixerBusFader" id="{6beba356-8b36-4840-ad92-4d17add82dd0}" />
+	<object class="SpatialiserEffect" id="{1e077956-d722-480e-957d-060858d6ab4c}" />
 	<object class="MixerBusFader" id="{19c0aba9-8718-4d38-a38e-929c45d33324}" />
 </objects>

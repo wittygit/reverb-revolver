@@ -13,6 +13,8 @@ public class Enemy : MonoBehaviour
     {
         player = GameObject.FindGameObjectWithTag("Player");
         transform.position = SpawnPosition;
+        GameManager.Instance.SetFMODPosition(GameManager.Instance.zombieLoop, this.gameObject);
+        GameManager.Instance.StartSound(GameManager.Instance.zombieLoop, GameManager.Instance.zombieLoopEvent);
     }
 
     void Update()
@@ -22,10 +24,15 @@ public class Enemy : MonoBehaviour
             Vector3 playerPosition = player.transform.position;
             transform.position = Vector3.MoveTowards(transform.position, playerPosition, GameManager.Instance.EnemySpeed * Time.deltaTime);
         }
+
+        GameManager.Instance.SetFMODPosition(GameManager.Instance.zombieLoop, this.gameObject);
     }
 
     public void Die()
     {
+        GameManager.Instance.StopSound(GameManager.Instance.zombieLoop);
+        GameManager.Instance.SetFMODPosition(GameManager.Instance.gunImpact, gameObject);
+        GameManager.Instance.PlayOneShot(GameManager.Instance.gunImpact, GameManager.Instance.gunImpactEvent);
         // play death sound
         GameManager.Instance.AddScore();
         Vector3 newSpawnPosition = possibleSpawnPositions[UnityEngine.Random.Range(0, possibleSpawnPositions.Length-1)];

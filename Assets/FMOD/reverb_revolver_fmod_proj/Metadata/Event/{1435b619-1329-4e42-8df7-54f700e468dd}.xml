@@ -8,7 +8,7 @@
 			<value>Zombie Near Miss</value>
 		</property>
 		<property name="outputFormat">
-			<value>0</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{95b849a1-de02-442f-b534-75a5201ce4bf}</destination>
@@ -86,9 +86,11 @@
 	<object class="MixerBusEffectChain" id="{9288f270-67c2-405e-a7d8-48174769b19b}">
 		<relationship name="effects">
 			<destination>{2c0210ab-8630-499b-abe5-3d23dee5dafe}</destination>
+			<destination>{5fabc386-6914-4fad-afa6-15469ca82682}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{bfe1a8a0-a9d0-418a-a3a0-0e51894542c8}" />
 	<object class="MixerBusFader" id="{5facbeb1-4e8c-4090-9b92-8b487241f720}" />
 	<object class="MixerBusFader" id="{2c0210ab-8630-499b-abe5-3d23dee5dafe}" />
+	<object class="SpatialiserEffect" id="{5fabc386-6914-4fad-afa6-15469ca82682}" />
 </objects>

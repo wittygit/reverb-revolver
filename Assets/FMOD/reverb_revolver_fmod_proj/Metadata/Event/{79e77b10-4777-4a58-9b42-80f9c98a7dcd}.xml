@@ -8,7 +8,7 @@
 			<value>gun 1 shot</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{efeef44e-13a1-4333-9d8a-7aaee3e01a9b}</destination>
@@ -98,6 +98,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{e373e5dd-6d22-47f8-8f09-cf3dec20dc73}">
+		<property name="volume">
+			<value>-2</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{3c09bc59-ea2d-454b-9a5a-d2ce0bd6d704}</destination>
 		</relationship>
@@ -143,11 +146,11 @@
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{aa1fcfdd-0401-4f6e-bd7f-abc58fe81fe9}">
-		<property name="start">
-			<value>0.12</value>
-		</property>
 		<property name="length">
-			<value>0.51954648526077096</value>
+			<value>0.45954648526077096</value>
+		</property>
+		<property name="timelockedOffset">
+			<value>0.059999999999999998</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{c18439d1-7de7-437e-a9f7-9455e96ab65c}</destination>
@@ -168,11 +171,11 @@
 		</relationship>
 	</object>
 	<object class="SingleSound" id="{9d58b01e-b01b-4549-8654-00e02a8c3ed6}">
-		<property name="start">
-			<value>0.059999999999999998</value>
-		</property>
 		<property name="length">
-			<value>0.58156462585034019</value>
+			<value>0.48156462585034021</value>
+		</property>
+		<property name="timelockedOffset">
+			<value>0.10000000000000001</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{60379547-f9f8-4cab-a30b-dc5f66fb1911}</destination>
@@ -198,6 +201,7 @@
 	<object class="MixerBusEffectChain" id="{3c09bc59-ea2d-454b-9a5a-d2ce0bd6d704}">
 		<relationship name="effects">
 			<destination>{4e3c2560-41c3-4f20-a248-42d29e90ea94}</destination>
+			<destination>{915cea98-1d4c-459a-b6b5-3a910b85fc78}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{5d5b6711-68ad-4815-af8c-a6dfb6ae29ab}" />
@@ -229,6 +233,7 @@
 	</object>
 	<object class="MixerBusPanner" id="{f47b9a56-b610-48f3-8b74-113ff52c4bc2}" />
 	<object class="MixerBusFader" id="{4e3c2560-41c3-4f20-a248-42d29e90ea94}" />
+	<object class="SpatialiserEffect" id="{915cea98-1d4c-459a-b6b5-3a910b85fc78}" />
 	<object class="MixerBusFader" id="{83e05981-d716-4297-9529-50350d1902df}" />
 	<object class="MixerBusFader" id="{883fea98-5225-4daa-8785-35ba837868e0}" />
 	<object class="MixerBusFader" id="{b1de0888-5fcc-4577-9b73-8f7aad29a4fc}" />

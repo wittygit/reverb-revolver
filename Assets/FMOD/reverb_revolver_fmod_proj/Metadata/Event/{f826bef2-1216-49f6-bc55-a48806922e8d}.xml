@@ -8,7 +8,7 @@
 			<value>near miss</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{16ef06ce-8bec-4e0d-9416-df650bea7876}</destination>
@@ -187,6 +187,7 @@
 	<object class="MixerBusEffectChain" id="{d95e7687-a2dc-44fd-b4d0-9b8e935e9e7e}">
 		<relationship name="effects">
 			<destination>{cb72eba9-7072-4d45-840f-06efa5a5a916}</destination>
+			<destination>{6a47a49e-be1c-4454-b230-47ee1992388e}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{f87c6abd-a5e0-4d7c-897f-da71c9b283fe}" />
@@ -220,6 +221,7 @@
 	</object>
 	<object class="MixerBusPanner" id="{1a94d9bb-ac1c-42eb-b89e-12aabcc20dec}" />
 	<object class="MixerBusFader" id="{cb72eba9-7072-4d45-840f-06efa5a5a916}" />
+	<object class="SpatialiserEffect" id="{6a47a49e-be1c-4454-b230-47ee1992388e}" />
 	<object class="AutomationCurve" id="{7b1919a3-09a7-4453-bff0-3643d29b30b9}">
 		<relationship name="parameter">
 			<destination>{9cf3d2a5-a976-4449-8cb6-4ff8bdcefa5b}</destination>

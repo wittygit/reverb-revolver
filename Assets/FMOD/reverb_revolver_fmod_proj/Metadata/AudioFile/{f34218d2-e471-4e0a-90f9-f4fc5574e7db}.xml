@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{f34218d2-e471-4e0a-90f9-f4fc5574e7db}">
+		<property name="assetPath">
+			<value>zombies/zombie_growl_04.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>3.0740625000000001</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{0a46cf57-6656-40d9-8983-0ca4a5cac7f3}</destination>
+		</relationship>
+	</object>
+</objects>

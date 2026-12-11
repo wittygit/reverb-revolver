@@ -260,8 +260,8 @@ Camera:
   m_GameObject: {fileID: 330585543}
   m_Enabled: 1
   serializedVersion: 2
-  m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -1126,6 +1126,62 @@ MonoBehaviour:
   EnemySpeed: 2
   enemyPrefab: {fileID: 8011277916298671714, guid: bf44a49c606eb484dbed2acee00782af, type: 3}
   speedIncrementRate: 0.25
+  gunShotEvent:
+    Guid:
+      Data1: 2045213456
+      Data2: 1247299447
+      Data3: -109034853
+      Data4: -847410487
+    Path: event:/Gun/Shots/gun 1 shot
+  gunImpactEvent:
+    Guid:
+      Data1: 1928309616
+      Data2: 1152049986
+      Data3: 1578650001
+      Data4: -474949670
+    Path: event:/Gun/Impacts/gun 1 impact
+  gunNearMissEvent:
+    Guid:
+      Data1: -131678478
+      Data2: 1240863254
+      Data3: -2002496068
+      Data4: -1926327802
+    Path: event:/Gun/Whir/near miss
+  playerBreathLoopEvent:
+    Guid:
+      Data1: -878067325
+      Data2: 1337837614
+      Data3: -1028963417
+      Data4: 941922510
+    Path: event:/Player/VO/grunts/breaths/player breath loop (vary intensity)
+  playerDeathEvent:
+    Guid:
+      Data1: -773378372
+      Data2: 1172869155
+      Data3: -308292449
+      Data4: -180470713
+    Path: event:/Player/VO/grunts/player death
+  zombieLoopEvent:
+    Guid:
+      Data1: 2104476571
+      Data2: 1169158077
+      Data3: -1306038123
+      Data4: 1370973196
+    Path: event:/Zombies/Loops/Zombie Noise Loop
+  windLoopEvent:
+    Guid:
+      Data1: -1818596227
+      Data2: 1122888976
+      Data3: -501579368
+      Data4: -1773290207
+    Path: event:/Ambience/wind loop
+  musicLoopEvent:
+    Guid:
+      Data1: -1551760283
+      Data2: 1136520042
+      Data3: 267928499
+      Data4: 1984723745
+    Path: event:/Music/game loop
 --- !u!4 &2105237129
 Transform:
   m_ObjectHideFlags: 0
