@@ -26,6 +26,7 @@ public class Bullet : MonoBehaviour
         if (collision.gameObject.tag == "Enemy")
         {
             Debug.Log("Hit");
+            // play hit sound
             collision.gameObject.GetComponent<Enemy>().Die();
             Destroy(gameObject);
         }

@@ -1,6 +1,7 @@
 using NUnit.Framework;
 using UnityEngine;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 
 public class Player : MonoBehaviour
 {
@@ -9,13 +10,17 @@ public class Player : MonoBehaviour
     [SerializeField] float sens;
     [SerializeField] float xLimit;
     float xRotation = 0f;
-    float yRotation = 0f;
 
     [Header("Bullet")]
     [SerializeField] private GameObject bulletPrefab;
+    [SerializeField] private float shootDelay = 0.5f;
     private List<GameObject> bullets;
+    private float shootDelayCounter = 0f;
+    private bool canShoot = true;
 
 
+    [Header("Debug")]
+    [SerializeField] private GameObject panel;
 
     void Start()
     {
@@ -30,19 +35,44 @@ public class Player : MonoBehaviour
         cam.transform.localRotation = Quaternion.Euler(xRotation, 0f, 0f);
         transform.rotation *= Quaternion.Euler(0, Input.GetAxis("Mouse X") * sens, 0f);
 
+        ShootDelayCheck();
+        CheckInput();
+    }
+
+    void CheckInput()
+    {
         if (Input.GetKeyDown(KeyCode.Mouse0))
         {
-            Shoot();
+            if(canShoot) Shoot();
+        }
+
+        if (Input.GetKeyDown(KeyCode.Tab))
+        {
+            panel.SetActive(!panel.activeSelf);
         }
     }
 
     void Shoot()
     {
+        canShoot = false;
         GameObject bullet;
         bullet = Instantiate(bulletPrefab, transform.position, Quaternion.identity);
         bullet.GetComponent<Bullet>().BulletDirection = cam.ScreenPointToRay(new Vector3(Screen.width / 2, Screen.height / 2, 0)).direction;
         bullets.Add(bullet);
-        
+
         // play shot sound
+    }
+
+    void ShootDelayCheck()
+    {
+        if (!canShoot)
+        {
+            shootDelayCounter += Time.deltaTime;
+            if (shootDelayCounter >= shootDelay)
+            {
+                canShoot = true;
+                shootDelayCounter = 0f;
+            }
+        }
     }
 }
