@@ -8,7 +8,6 @@ public class Bullet : MonoBehaviour
     public Vector3 BulletDirection;
     private float bulletTimer = 0;
 
-
     void Update()
     {
         bulletTimer += Time.deltaTime;
@@ -29,6 +28,14 @@ public class Bullet : MonoBehaviour
             // play hit sound
             collision.gameObject.GetComponent<Enemy>().Die();
             Destroy(gameObject);
+        }
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        if (other.gameObject.tag == "NearMiss")
+        {
+            GameManager.Instance.PlayOneShot(ref GameManager.Instance.gunNearMiss, GameManager.Instance.gunNearMissEvent, this.gameObject);
         }
     }
 

@@ -42,10 +42,10 @@ MonoBehaviour:
   Path: Assets/FMOD/reverb_revolver_fmod_proj/Build/Desktop/VO.bank
   Name: VO
   StudioPath: bank:/VO
-  lastModified: 639325685073898639
+  lastModified: 639325728592505591
   FileSizes:
   - Name: Desktop
-    Value: 800832
+    Value: 801056
   Exists: 1
 --- !u!114 &-7397470394671514764
 MonoBehaviour:
@@ -89,10 +89,10 @@ MonoBehaviour:
   Path: Assets/FMOD/reverb_revolver_fmod_proj/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 639325703666695659
+  lastModified: 639325728590819754
   FileSizes:
   - Name: Desktop
-    Value: 786304
+    Value: 785536
   Exists: 1
 --- !u!114 &-6691014327142352467
 MonoBehaviour:
@@ -174,7 +174,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 2600
+  Length: 2120
 --- !u!114 &-2648695814211420808
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -217,34 +217,10 @@ MonoBehaviour:
   Path: Assets/FMOD/reverb_revolver_fmod_proj/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639325676189476674
+  lastModified: 639325728590631987
   FileSizes:
   - Name: Desktop
-    Value: 1868
-  Exists: 1
---- !u!114 &-819802897658963361
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/near miss/EnemyCloseness
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
-  Name: EnemyCloseness
-  StudioPath: 
-  Min: 0
-  Max: 10
-  Default: 0
-  ID:
-    data1: 3022817169
-    data2: 3494944573
-  Type: 0
-  IsGlobal: 0
-  Labels: []
+    Value: 1812
   Exists: 1
 --- !u!114 &-567884978026838491
 MonoBehaviour:
@@ -314,7 +290,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2246397225315821016}
   cacheVersion: 131861
-  cacheTime: 639325703666695659
+  cacheTime: 639325728592505591
   SerializableEventsDict:
   - key: event:/Music/game loop
     index: 0
@@ -464,7 +440,7 @@ MonoBehaviour:
   Path: Assets/FMOD/reverb_revolver_fmod_proj/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639325676189461639
+  lastModified: 639325728590626952
   FileSizes:
   - Name: Desktop
     Value: 1074
@@ -627,8 +603,7 @@ MonoBehaviour:
   IsStream: 0
   Is3D: 1
   IsOneShot: 1
-  Parameters:
-  - {fileID: -819802897658963361}
+  Parameters: []
   MinDistance: 1
   MaxDistance: 20
   Length: 1163

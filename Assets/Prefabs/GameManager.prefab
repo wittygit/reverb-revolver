@@ -45,7 +45,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   Score: 0
-  EnemySpeed: 2
+  EnemySpeed: 1.5
   enemyPrefab: {fileID: 8011277916298671714, guid: bf44a49c606eb484dbed2acee00782af, type: 3}
   speedIncrementRate: 0.25
   gunShotEvent:
